@@ -44,18 +44,18 @@
         <!-- org/projectlombok/lombok -->
         <lombok.version>1.18.48</lombok.version>
         <!-- org/mybatis/mybatis -->
-        <mybatis.version>3.5.19</mybatis.version>
+        <mybatis.version>3.5.20</mybatis.version>
         <!-- com/baomidou/mybatis-plus-bom -->
         <mybatis-plus.version>3.5.19</mybatis-plus.version>
         <!-- org/mybatis/mybatis-spring -->
         <mybatis-spring.version>4.1.0</mybatis-spring.version>
         <!-- com/github/oshi/oshi-core -->
-        <oshi.version>7.8.0</oshi.version>
+        <oshi.version>7.9.0</oshi.version>
         <!-- org/redisson/redisson -->
-        <redisson.version>4.8.0</redisson.version>
+        <redisson.version>4.9.0</redisson.version>
         <revision>1.0-SNAPSHOT</revision>
         <!-- org/springdoc/springdoc-openapi-bom -->
-        <springdoc-openapi.version>3.2.1</springdoc-openapi.version>
+        <springdoc-openapi.version>3.3.0</springdoc-openapi.version>
     </properties>
 
     <repositories>
